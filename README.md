@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Omar 👋
 
-<!--
-**OmarQuttaineh94/OmarQuttaineh94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Computer Science student and a daily Linux user. While I appreciate solid software architecture, my true passion lies in **Frontend Development** and **UI/UX Design**. I enjoy combining code and design to build clean, intuitive, and user-centric digital experiences.
 
-Here are some ideas to get you started:
+### 🛠️ What I'm currently focusing on:
+- Deepening my knowledge in web fundamentals (HTML, CSS, JS).
+- Designing and building my own personal portfolio from scratch.
+- Exploring how AI can enhance frontend workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack & Tools:
+- **Environment:** Linux 🐧
+- **Focus:** Frontend, UI/UX, Clean Code
+- **Core CS:** Low-level systems (nand2tetris)
+
+### 🌱 Fun Fact:
+I believe that great software isn't just about how it works under the hood, but how it feels in the hands of the user.
+
+---
+📫 **How to reach me:** Please feel free to check out my LinkedIn profile!
